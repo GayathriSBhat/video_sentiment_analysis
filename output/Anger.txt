@@ -1,0 +1,19 @@
+Video: Anger.mp4
+Model: models/gemini-3.1-pro-preview
+Language: hi
+Generated: 2026-04-28T14:41:50
+
+[00:00:00.000 - 00:00:02.200] SPEAKER_1 (sad): Bhai, ye galat hai Rehman bhai.
+[00:00:02.200 - 00:00:05.900] SPEAKER_1 (angry): Apno se hi gaddari kar rahe hain aap.
+[00:00:05.900 - 00:00:09.200] SPEAKER_1 (angry): Kinke saath haath mila rahe hain aap?
+[00:00:09.200 - 00:00:13.000] SPEAKER_1 (angry): In madarchodon ke saath.
+[00:00:21.000 - 00:00:24.300] SPEAKER_2 (angry): Ye kaum ka drama mujhe mat dikha saale.
+[00:00:24.300 - 00:00:29.000] SPEAKER_2 (angry): Char goli khayi hai maine apne kaum ke liye.
+[00:00:29.000 - 00:00:35.000] SPEAKER_2 (angry): Baccha kha liya kaum ne mera, badle mein thoda wapas le liya na
+[00:00:35.000 - 00:00:40.500] SPEAKER_2 (angry): Toh kaun sa teri ammi cheen li tujhse saale?
+[00:00:40.500 - 00:00:41.500] SPEAKER_1 (fear): Bhai...
+[00:00:41.500 - 00:00:46.000] SPEAKER_2 (angry): Tu mujhe sikhayega madarchod? Mujhe sikhayega madarchod!
+[00:00:46.000 - 00:00:47.000] SPEAKER_3 (neutral): Aap andar chalo.
+[00:00:47.000 - 00:00:50.800] SPEAKER_3 (fear): Bhai baccha hai, rehne do, rehne do, rehne do bhai baccha hai, baccha hai, baccha hai.
+[00:00:50.800 - 00:00:55.000] SPEAKER_3 (angry): Tu yahan se ja. Dimag kharab ho gaya tera, khamakha baten kar raha hai.
+[00:00:55.000 - 00:00:57.000] SPEAKER_3 (neutral): Hamza...

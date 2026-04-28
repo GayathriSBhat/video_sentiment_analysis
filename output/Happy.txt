@@ -1,0 +1,48 @@
+Video: Happy.mp4
+Model: models/gemini-3.1-pro-preview
+Language: en
+Generated: 2026-04-28T14:45:01
+
+[00:00:00.000 - 00:00:08.000] SPEAKER_1 (neutral): Show up early. Call qualified persons. Qualified persons are interested in investing and have money to invest now.
+[00:00:08.000 - 00:00:09.000] SPEAKER_2 (neutral): Chris.
+[00:00:09.000 - 00:00:10.000] SPEAKER_1 (neutral): Yes, sir.
+[00:00:10.000 - 00:00:12.000] SPEAKER_2 (neutral): Would you get me some coffee, please?
+[00:00:12.000 - 00:00:15.500] SPEAKER_1 (neutral): Favors for Frakesh, our office manager. All day.
+[00:00:16.000 - 00:00:25.500] SPEAKER_1 (neutral): My name is Chris Gardner calling for Mr. Michael Anderson. Yes, sir, we're having a lunch actually this Thursday. Okay, next time. Alright, I'm going to hold you to that. Okay, yes. Thank you.
+[00:00:26.000 - 00:00:28.000] SPEAKER_2 (neutral): Want to get me a donut, Chris?
+[00:00:30.000 - 00:00:32.000] SPEAKER_1 (neutral): Yes, sir.
+[00:00:32.500 - 00:00:36.000] SPEAKER_1 (sad): Feeling underrated and unappreciated.
+[00:00:36.000 - 00:00:48.000] SPEAKER_1 (neutral): Hello, Mr. Ronald Fryer. Why, good morning to you, sir. My name is Chris Gardner and I'm calling from Dean Witter. Yes, I have some very, very valuable information on what's called a tax-free bond. Okay, thank you, sir.
+[00:00:48.000 - 00:00:54.000] SPEAKER_1 (neutral): Then catch the bus by four to the place where they can't spell happiness.
+[00:00:54.000 - 00:00:58.000] SPEAKER_1 (neutral): Then the cross-town. The 22 home.
+[00:00:59.000 - 00:01:40.000] SPEAKER_3 (neutral): Hey, Chris.
+[00:01:40.000 - 00:01:41.000] SPEAKER_1 (neutral): Hey, hey, Ralph.
+[00:01:41.000 - 00:01:42.500] SPEAKER_3 (angry): I'm waiting.
+[00:01:43.000 - 00:01:47.000] SPEAKER_1 (fear): Alright, I got that for you, Ralph. I'm going to get that for you.
+[00:01:55.000 - 00:01:58.000] SPEAKER_1 (neutral): Whoever brought in the most money after six months was usually hired.
+[00:01:58.000 - 00:02:01.000] SPEAKER_1 (neutral): Yes, hello, Chris Gardner calling for Mr. Walter Hahn.
+[00:02:01.000 - 00:02:09.000] SPEAKER_1 (neutral): We were all working our way up call sheets to sign clients. From the bottom to the top. From the doorman to the CEO.
+[00:02:10.000 - 00:02:16.000] SPEAKER_1 (neutral): They'd stay till seven, but I had Christopher. I had to do in six hours what they'd do in nine.
+[00:02:16.000 - 00:02:19.000] SPEAKER_1 (neutral): Good afternoon. My name is Chris Gardner. I'm calling from Dean Witter.
+[00:02:19.000 - 00:02:23.000] SPEAKER_1 (neutral): In order not to waste any time, I wasn't hanging up the phone in between calls.
+[00:02:23.000 - 00:02:26.000] SPEAKER_1 (neutral): Okay, thank you very much.
+[00:02:27.000 - 00:02:32.000] SPEAKER_1 (neutral): I realized that by not hanging up the phone, I gained another eight minutes a day.
+[00:02:32.000 - 00:02:35.000] SPEAKER_1 (neutral): Good morning to you. My name is Chris Gardner. I'm calling from Dean Witter.
+[00:02:35.000 - 00:02:39.000] SPEAKER_1 (neutral): I also wasn't drinking water so I didn't waste any time in the bathroom.
+[00:02:39.000 - 00:02:45.000] SPEAKER_1 (neutral): Yes, I'd love to have the opportunity... okay, no problem at all, sir. Thank you very much.
+[00:02:45.000 - 00:02:52.000] SPEAKER_1 (neutral): But even doing all this, after two months, I still didn't have time to work my way up a sheet.
+[00:02:57.000 - 00:02:59.000] SPEAKER_4 (neutral): Walter Ribbon's office.
+[00:02:59.000 - 00:03:01.000] SPEAKER_1 (neutral): Yes, hello. My name is Chris Gardner. I'm calling for Mr. Walter Ribbon.
+[00:03:01.000 - 00:03:02.000] SPEAKER_4 (neutral): Concerning?
+[00:03:02.000 - 00:03:04.000] SPEAKER_1 (neutral): Yes, ma'am, I'm calling from Dean Witter.
+[00:03:04.000 - 00:03:06.000] SPEAKER_4 (neutral): Just a moment.
+[00:03:08.000 - 00:03:09.000] SPEAKER_5 (neutral): Hello.
+[00:03:09.000 - 00:03:13.000] SPEAKER_1 (neutral): Mr. Ribbon? Why, hello, sir. My name is Chris Gardner. I'm calling from Dean Witter.
+[00:03:13.000 - 00:03:14.000] SPEAKER_5 (neutral): Yeah, Chris.
+[00:03:14.000 - 00:03:21.000] SPEAKER_1 (neutral): Yes, Mr. Ribbon. I would love to have the opportunity to sit with you to discuss some of our products and I'm certain that I could be of some assistance to you.
+[00:03:21.000 - 00:03:23.000] SPEAKER_5 (neutral): Can you be here in 20 minutes?
+[00:03:23.000 - 00:03:26.000] SPEAKER_1 (happy): 20 minutes? Absolutely.
+[00:03:26.000 - 00:03:30.000] SPEAKER_5 (neutral): Just had someone cancel. Come now and I'll give you a few minutes before the 49ers.
+[00:03:30.000 - 00:03:31.000] SPEAKER_5 (happy): Monday Night Football, buddy.
+[00:03:31.000 - 00:03:33.000] SPEAKER_1 (happy): Yes, sir. Thank you very much.
+[00:03:33.000 - 00:03:35.000] SPEAKER_5 (neutral): See you soon. Bye-bye.

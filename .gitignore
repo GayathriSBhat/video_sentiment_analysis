@@ -10,10 +10,13 @@ wheels/
 .venv
 
 # data
-.data/
+data/
 
 # output
-.output/
+output/
 
 # secrets
 .env
+.pub
+ssh_private_key
+.ssh/

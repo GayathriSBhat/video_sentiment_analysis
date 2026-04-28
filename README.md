@@ -1,0 +1,1 @@
+run the trannscribe_sentiment.py to transcribe videos and classify the transcription on speaker level and detected emotion. z
